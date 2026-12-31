@@ -3,6 +3,7 @@
 - 👨‍💻 I’m @ekabayu
 - 🌱 I life in Surabaya, Indonesia
 - 🏫 Recent graduate from Universitas Brawijaya, Malang, Indonesia
+- 💼 Currently working as a Fullstack Developer at one of Indonesia's leading manufacturing companies
 
 <p align="left">
 <a href="https://github.com/EBay12Y">
